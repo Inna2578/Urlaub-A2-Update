@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Urlaubstrainer – Menü</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#333"/>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Urlaub">
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4;
+           display: flex; flex-direction: column; align-items: center; justify-content: center;
+           height: 100vh; margin: 0; }
+    h1 { margin-bottom: 30px; }
+    .menu { display: flex; flex-direction: column; gap: 15px; }
+    a { display: block; padding: 15px 25px; background: #333; color: white;
+        text-decoration: none; border-radius: 8px; text-align: center; font-size: 18px; }
+    a:hover { background: #555; }
+  </style>
+</head>
+<body>
+  <h1>🌞 Urlaubstrainer</h1>
+  <div class="menu">
+    <a href="flashcards.html">📖 Wörter-Karten</a>
+    <a href="quiz.html">📝 Lückensätze-Quiz</a>
+    <a href="questions.html">❓ Fragenkarten</a>
+  </div>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
